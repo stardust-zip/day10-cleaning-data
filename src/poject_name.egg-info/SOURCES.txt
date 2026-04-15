@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/cleaning.py
+src/cleaning_solution.py
+src/poject_name.egg-info/PKG-INFO
+src/poject_name.egg-info/SOURCES.txt
+src/poject_name.egg-info/dependency_links.txt
+src/poject_name.egg-info/requires.txt
+src/poject_name.egg-info/top_level.txt
